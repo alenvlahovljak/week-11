@@ -14,8 +14,9 @@ int zbirMatrice(const int matrica[][kapacitet], int redovi, int kolone) {
 
 // Samostalno: saberite vrijednosti samo prve kolone.
 int zbirPrveKolone(const int matrica[][kapacitet], int redovi) {
-    // TODO: saberite elemente kolone s indeksom 0.
-    return 0;
+    int zbir = 0;
+    for (int red = 0; red < redovi; ++red) zbir += matrica[red][0];
+    return zbir;
 }
 
 int main() {
