@@ -20,8 +20,10 @@ int najbliziBroj(const std::vector<int>& brojevi, int trazeni) {
 
 // Samostalno: prebrojte pojavljivanja pronadjenog broja.
 int brojPojavljivanja(const std::vector<int>& brojevi, int trazeni) {
-    // TODO: prebrojte pojavljivanja trazene vrijednosti.
-    return 0;
+    int broj = 0;
+    for (int element : brojevi)
+        if (element == trazeni) ++broj;
+    return broj;
 }
 
 int main() {
