@@ -10,8 +10,10 @@ int zbirElemenata(const int niz[], int duzina) {
 
 // Samostalno: pronadjite najveci element istog niza.
 int najveciElement(const int niz[], int duzina) {
-    // TODO: pronadjite najveci element niza.
-    return niz[0];
+    int najveci = niz[0];
+    for (int i = 1; i < duzina; ++i)
+        if (niz[i] > najveci) najveci = niz[i];
+    return najveci;
 }
 
 int main() {
