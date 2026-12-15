@@ -16,7 +16,8 @@ void ispisi(const int brojevi[], int duzina) {
 
 // Samostalno: provjerite je li niz vec sortiran.
 bool jeSortiran(const int brojevi[], int duzina) {
-    // TODO: provjerite svaki par susjednih elemenata.
+    for (int i = 1; i < duzina; ++i)
+        if (brojevi[i - 1] > brojevi[i]) return false;
     return true;
 }
 
