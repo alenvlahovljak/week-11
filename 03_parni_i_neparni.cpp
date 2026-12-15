@@ -26,8 +26,10 @@ void ispisiPoParnosti(const int brojevi[], int duzina, bool parni) {
 
 // Samostalno: zasebno prebrojte parne elemente.
 int brojParnih(const int brojevi[], int duzina) {
-    // TODO: prebrojte parne clanove.
-    return 0;
+    int broj = 0;
+    for (int i = 0; i < duzina; ++i)
+        if (brojevi[i] % 2 == 0) ++broj;
+    return broj;
 }
 
 int main() {

@@ -1,6 +1,6 @@
 # Sedmica 11: Nizovi, matrice i vektori
 
-Korak 5 od 14: primjer i samostalni zadatak 03.
+Korak 6 od 14: rjesenje samostalnog zadatka 03.
 Prvo procitajte komentar `Primjer` u fajlu, pa dopunite funkciju pod komentarom `Samostalno`.
 Odmah naredni Git korak pokazuje rjesenje.
 
