@@ -53,7 +53,7 @@ Osnovni zadatak ispisuje `Prvi: 4`, `Posljednji: 5`, `Zbir: 27` u tri reda. **Sa
 
 ## 02. Sortiranje niza
 
-U [02_sortiranje_niza.cpp](02_sortiranje_niza.cpp) pratite funkciju `sortiraj`. Bez `std::sort` ona poredi susjedne elemente i zamijenite ih kada je lijevi veći. Nakon svakog spoljnog prolaza najveći preostali broj je na svom mjestu, pa unutrašnja petlja može završiti ranije. Funkcija mijenja izvorni niz; ne vraća novi.
+U [02_sortiranje_niza.cpp](02_sortiranje_niza.cpp) pratite funkciju `sortiraj`. Bez `std::sort` ona poredi susjedne elemente i zamjenjuje ih kada je lijevi veći. Nakon svakog spoljnog prolaza najveći preostali broj je na svom mjestu, pa unutrašnja petlja može završiti ranije. Funkcija mijenja izvorni niz; ne vraća novi.
 
 | Ulaz: dužina pa elementi | Ispis poslije sortiranja |
 | --- | --- |
