@@ -1,6 +1,6 @@
 # Sedmica 11: Nizovi, matrice i vektori
 
-Korak 10 od 14: rjesenje samostalnog zadatka 05.
+Korak 11 od 14: primjer i samostalni zadatak 06.
 Prvo procitajte komentar `Primjer` u fajlu, pa dopunite funkciju pod komentarom `Samostalno`.
 Odmah naredni Git korak pokazuje rjesenje.
 
@@ -11,5 +11,6 @@ Odmah naredni Git korak pokazuje rjesenje.
 - [03_parni_i_neparni.cpp](03_parni_i_neparni.cpp)
 - [04_ispis_matrice.cpp](04_ispis_matrice.cpp)
 - [05_zbir_matrice.cpp](05_zbir_matrice.cpp)
+- [06_vektor.cpp](06_vektor.cpp)
 
 Potpune upute i primjeri nalaze se na grani `main`.
