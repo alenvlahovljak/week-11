@@ -14,8 +14,9 @@ void ispisiMatricu(const int matrica[][4], int redovi) {
 
 // Samostalno: saberite vrijednosti samo prvog reda.
 int zbirPrvogReda(const int matrica[][4]) {
-    // TODO: saberite elemente reda s indeksom 0.
-    return 0;
+    int zbir = 0;
+    for (int kolona = 0; kolona < 4; ++kolona) zbir += matrica[0][kolona];
+    return zbir;
 }
 
 int main() {
