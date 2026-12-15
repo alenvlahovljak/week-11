@@ -20,8 +20,10 @@ void ispisi(const std::vector<int>& brojevi) {
 
 // Samostalno: prebrojte nule koje su ostale u vektoru.
 int brojNula(const std::vector<int>& brojevi) {
-    // TODO: prebrojte preostale nule.
-    return 0;
+    int broj = 0;
+    for (int element : brojevi)
+        if (element == 0) ++broj;
+    return broj;
 }
 
 int main() {
