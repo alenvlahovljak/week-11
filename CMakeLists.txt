@@ -7,3 +7,4 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(01_osnove_niza 01_osnove_niza.cpp)
 add_executable(02_sortiranje_niza 02_sortiranje_niza.cpp)
+add_executable(03_parni_i_neparni 03_parni_i_neparni.cpp)
